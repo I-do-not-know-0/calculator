@@ -1,11 +1,3 @@
-# def hello(name: str):
-#     print(f"hello, {name}")
-
-
-# name = 'Max'   
-# hello(name=name)
-
-
 
 def plus(a, b):
     print(a + b)

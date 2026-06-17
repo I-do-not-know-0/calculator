@@ -1,2 +1,8 @@
-# calculator
-app for study
+# Calculator
+App for study.
+
+## How to run
+
+```
+python main.py
+```
