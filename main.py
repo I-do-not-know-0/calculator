@@ -1,46 +1,38 @@
+from operations import plus, minus
 
-def plus(a, b):
-    print(a + b)
-    
-def minus(a, b):
-    print(a - b)
-
-run = True
-while run:
-
+def get_numbers():
     try:
         a = int(input('a= '))
         b = int(input('b= '))
-        
-        # if a.isnumeric():
-        #     print('ok')
-        # else:
-        #     print('not ok')
-        
-        
+    
         check_sign = True
+        return check_sign, a, b
     except ValueError:
         print('only numbers')
         check_sign = False
-    # finally:
-    #     print('finally')
+        return check_sign
+    
+
+
+def main():
+    run = True
+    while run:
+        check_sign, a, b = get_numbers()
         
-    while check_sign:
+        while check_sign:
 
-        sign = input('+ or - ')
-        
-        if sign == '+':
-            plus(a, b)
-            break
-        elif sign == '-':
-            minus(a, b)
-            break
-        else:
-            print('wrong sign')
+            sign = input('+ or - ')
+            
+            if sign == '+':
+                plus(a, b)
+                break
+            elif sign == '-':
+                minus(a, b)
+                break
+            else:
+                print('wrong sign')
 
 
-
-  
-# a = "23".isnumeric()  
-# print(a)
-
+if __name__ == '__main__':
+    main()
+    
